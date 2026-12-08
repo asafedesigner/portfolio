@@ -590,6 +590,13 @@ section[id], .view{scroll-margin-top:80px}
 .prose blockquote{margin:1.6em 0; padding:var(--s2) 0 var(--s2) var(--s5); border-left:6px solid var(--hl); font-family:var(--display); font-weight:700; font-size:clamp(21px,2.4vw,26px); line-height:1.35}
 .prose blockquote p{margin:0}
 .post-card .art img.is-art{filter:none}
+.takeaway{display:flex; flex-direction:column; gap:var(--s3)}
+.takeaway h2{margin-bottom:var(--s1)}
+.takeaway p{margin:0}
+.takeaway:has(p:nth-of-type(3)) p{font-family:var(--sans); font-weight:500; font-size:19px; line-height:1.6}
+.takeaway:has(p:nth-of-type(3)) p:first-of-type{font-family:var(--display); font-weight:700; font-size:21px; line-height:1.45}
+.prose ul.sources{font-size:16px; line-height:1.55; color:var(--ink-soft)}
+.prose ul.sources a{color:var(--ink)}
 .post-card{position:relative}
 .post-card h2 a{color:inherit; text-decoration:none}
 .post-card h2 a::after{content:""; position:absolute; inset:0; z-index:1}
@@ -691,7 +698,7 @@ input[type="text"], textarea, [contenteditable]{cursor:text}
       <span class="hand">Tag · 1 post</span>
       <h1 class="list-h1 is-tag"><span class="mark">#Double Diamond</span></h1>
       <p class="lede">Modelo de processo de design publicado pelo Design Council, do Reino Unido, em 2005. Tem quatro fases (descobrir, definir, desenvolver e entregar) e alterna momentos de abrir possibilidades com momentos de convergir.</p>
-      <nav class="filters" aria-label="Filtrar por categoria"><a href="/blog/">Todos<span class="n">3</span></a><a href="/blog/categoria/experiencia/">Experiência<span class="n">1</span></a><a href="/blog/categoria/produto/">Produto<span class="n">1</span></a><a href="/blog/categoria/tecnologia/">Tecnologia<span class="n">1</span></a></nav>
+      <nav class="filters" aria-label="Filtrar por categoria"><a href="/blog/">Todos<span class="n">4</span></a><a href="/blog/categoria/experiencia/">Experiência<span class="n">2</span></a><a href="/blog/categoria/produto/">Produto<span class="n">1</span></a><a href="/blog/categoria/tecnologia/">Tecnologia<span class="n">1</span></a></nav>
     </div>
   </section>
   <section class="wrap" aria-label="Posts">

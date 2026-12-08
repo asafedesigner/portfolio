@@ -604,6 +604,13 @@ section[id], .view{scroll-margin-top:80px}
 .prose blockquote{margin:1.6em 0; padding:var(--s2) 0 var(--s2) var(--s5); border-left:6px solid var(--hl); font-family:var(--display); font-weight:700; font-size:clamp(21px,2.4vw,26px); line-height:1.35}
 .prose blockquote p{margin:0}
 .post-card .art img.is-art{filter:none}
+.takeaway{display:flex; flex-direction:column; gap:var(--s3)}
+.takeaway h2{margin-bottom:var(--s1)}
+.takeaway p{margin:0}
+.takeaway:has(p:nth-of-type(3)) p{font-family:var(--sans); font-weight:500; font-size:19px; line-height:1.6}
+.takeaway:has(p:nth-of-type(3)) p:first-of-type{font-family:var(--display); font-weight:700; font-size:21px; line-height:1.45}
+.prose ul.sources{font-size:16px; line-height:1.55; color:var(--ink-soft)}
+.prose ul.sources a{color:var(--ink)}
 .post-card{position:relative}
 .post-card h2 a{color:inherit; text-decoration:none}
 .post-card h2 a::after{content:""; position:absolute; inset:0; z-index:1}
