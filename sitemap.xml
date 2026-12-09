@@ -168,4 +168,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.asafedesigner.com.br/en/blog/why-thinking-about-certain-things-makes-you-anxious/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asafedesigner.com.br/en/blog/why-thinking-about-certain-things-makes-you-anxious/"/>
   </url>
+  <url>
+    <loc>https://www.asafedesigner.com.br/blog/o-muse-pode-acelerar-a-teoria-da-internet-morta/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.asafedesigner.com.br/blog/o-muse-pode-acelerar-a-teoria-da-internet-morta/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asafedesigner.com.br/en/blog/meta-muse-dead-internet-theory/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asafedesigner.com.br/en/blog/meta-muse-dead-internet-theory/"/>
+  </url>
+  <url>
+    <loc>https://www.asafedesigner.com.br/en/blog/meta-muse-dead-internet-theory/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.asafedesigner.com.br/blog/o-muse-pode-acelerar-a-teoria-da-internet-morta/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asafedesigner.com.br/en/blog/meta-muse-dead-internet-theory/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asafedesigner.com.br/en/blog/meta-muse-dead-internet-theory/"/>
+  </url>
 </urlset>
