@@ -433,6 +433,9 @@ section[id], .view{scroll-margin-top:80px}
 .teaser:focus-visible{outline-offset:4px; border-radius:var(--r-lg)}
 .t-top{color:var(--on-hl); padding:var(--s6) var(--s5); display:flex; flex-direction:column; gap:var(--s2); border-bottom:var(--b-ui) solid var(--line); min-height:200px; justify-content:flex-end}
 .t-top.c1{background:var(--cat-percepcao)} .t-top.c2{background:var(--cat-social)}
+.t-top.c3{background:var(--cat-memoria)}
+.teasers > .teaser:first-child:nth-last-child(3){grid-column:1/-1}
+
 .t-k{font-size:12px; font-weight:800; text-transform:uppercase; letter-spacing:.07em}
 .t-big{font-family:var(--display); font-weight:800; font-size:clamp(40px, 5vw, 64px); line-height:.95; letter-spacing:-1.5px}
 .t-cap{font-family:var(--hand); font-weight:700; font-size:26px; line-height:1}
@@ -649,9 +652,22 @@ input[type="text"], textarea, [contenteditable]{cursor:text}
     <div class="wrap">
       <div class="sec-head">
         <h2 id="cs">Cases</h2>
-        <span class="hand">por enquanto, dois</span>
+        <span class="hand">por enquanto, três</span>
       </div>
       <div class="teasers">
+        <a class="teaser" href="cases/discovery/">
+          <div class="t-top c3">
+            <span class="t-k">CRM Educacional · Design Ops</span>
+            <span class="t-big tab">1 mês → horas</span>
+            <span class="t-cap">para o discovery de uma funcionalidade</span>
+          </div>
+          <div class="t-body">
+            <h3>Seu time tem tickets e dados de uso, mas o discovery ainda é manual?</h3>
+            <span class="ans">eu te ajudo.</span>
+            <p>Um fluxo de agentes que lê os tickets todo dia, separa bug de problema de usabilidade e cruza cada funcionalidade com Hotjar e GA4.</p>
+            <span class="btn btn-primary t-btn">Ver o case</span>
+          </div>
+        </a>
         <a class="teaser" href="cases/adscanner/">
           <div class="t-top c2">
             <span class="t-k">ADScanner · IA generativa</span>

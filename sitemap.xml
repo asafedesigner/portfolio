@@ -182,4 +182,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.asafedesigner.com.br/en/blog/meta-muse-dead-internet-theory/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asafedesigner.com.br/en/blog/meta-muse-dead-internet-theory/"/>
   </url>
+  <url>
+    <loc>https://www.asafedesigner.com.br/cases/discovery/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.asafedesigner.com.br/cases/discovery/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asafedesigner.com.br/en/cases/discovery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asafedesigner.com.br/en/cases/discovery/"/>
+  </url>
+  <url>
+    <loc>https://www.asafedesigner.com.br/en/cases/discovery/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.asafedesigner.com.br/cases/discovery/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asafedesigner.com.br/en/cases/discovery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asafedesigner.com.br/en/cases/discovery/"/>
+  </url>
 </urlset>
