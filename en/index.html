@@ -434,6 +434,13 @@ section[id], .view{scroll-margin-top:80px}
 .t-top{color:var(--on-hl); padding:var(--s6) var(--s5); display:flex; flex-direction:column; gap:var(--s2); border-bottom:var(--b-ui) solid var(--line); min-height:200px; justify-content:flex-end}
 .t-top.c1{background:var(--cat-percepcao)} .t-top.c2{background:var(--cat-social)}
 .t-top.c3{background:var(--cat-memoria)}
+.t-top{position:relative}
+.t-logo{position:absolute; top:var(--s4); right:var(--s4); display:inline-flex; align-items:center; background:#111; border:var(--b-ui) solid var(--on-hl); border-radius:var(--r-pill); padding:8px 14px; transform:rotate(3deg)}
+.t-logo img{display:block; height:26px; width:auto}
+.t-logo.round{padding:3px}
+.t-logo.round img{height:46px; border-radius:50%}
+@media (max-width:700px){ .t-logo{position:static; align-self:flex-start; order:-1; margin-bottom:var(--s2); transform:rotate(-2deg)} }
+
 .teasers > .teaser:first-child:nth-last-child(3){grid-column:1/-1}
 
 .t-k{font-size:12px; font-weight:800; text-transform:uppercase; letter-spacing:.07em}
@@ -657,6 +664,7 @@ input[type="text"], textarea, [contenteditable]{cursor:text}
       <div class="teasers">
         <a class="teaser" href="cases/discovery/">
           <div class="t-top c3">
+            <span class="t-logo"><img src="/logos/crm-educacional.webp" alt="CRM Educacional logo" width="900" height="159" loading="lazy"></span>
             <span class="t-k">CRM Educacional · Design Ops</span>
             <span class="t-big tab">1 month → hours</span>
             <span class="t-cap">for the discovery phase of a feature</span>
@@ -670,6 +678,7 @@ input[type="text"], textarea, [contenteditable]{cursor:text}
         </a>
         <a class="teaser" href="cases/adscanner/">
           <div class="t-top c2">
+            <span class="t-logo"><img src="/logos/adscanner.webp" alt="ADScanner logo" width="480" height="148" loading="lazy"></span>
             <span class="t-k">ADScanner · Generative AI</span>
             <span class="t-big tab">32 → 16 min</span>
             <span class="t-cap">to ship a ready-to-post ad</span>
@@ -683,6 +692,7 @@ input[type="text"], textarea, [contenteditable]{cursor:text}
         </a>
         <a class="teaser" href="cases/sinapsys/">
           <div class="t-top c1">
+            <span class="t-logo round"><img src="/logos/sinapsys.webp" alt="Sinapsys logo" width="200" height="200" loading="lazy"></span>
             <span class="t-k">Sinapsys · AI Hub</span>
             <span class="t-big">state by state</span>
             <span class="t-cap">from the LLM map to the screen</span>
