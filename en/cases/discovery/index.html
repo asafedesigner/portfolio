@@ -703,6 +703,87 @@ input[type="text"], textarea, [contenteditable]{cursor:text}
 @keyframes dgfile{0%,100%{transform:translateY(0)} 50%{transform:translateY(5px)}}
 @keyframes dgspin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion: reduce){ .dg *{animation:none !important} .dg .pk{display:none} }
+
+.crm{--c-bg:#F1F2F5; --c-card:#FFFFFF; --c-line:#E1E5EB; --c-ink:#1D2433; --c-soft:#5B6475; --c-navy:#0A3D7A; --c-blue:#1463FF; --c-blue-50:#E8F0FE;
+  --c-bug:#C0182B; --c-duv:#1463FF; --c-cfg:#F07800; --c-mel:#2E8540;
+  font-family:var(--sans); color:var(--c-ink); background:var(--c-bg); border:var(--b-panel) solid var(--line); border-radius:var(--r-lg); padding:clamp(14px,2.4vw,28px); margin-top:var(--s5); color-scheme:light}
+.crm *{box-sizing:border-box}
+.crm h3,.crm h4,.crm h5,.crm h6,.crm p,.crm dl{margin:0}
+.crm-bar.rest{opacity:.45}
+.crm button{font:inherit; color:inherit; background:none; border:0; padding:0}
+.crm-tabs{display:flex; gap:24px; border-bottom:1px solid var(--c-line); margin-bottom:18px}
+.crm-tabs button{font-size:14px; font-weight:700; color:var(--c-soft); padding:4px 2px 12px; border-bottom:3px solid transparent; margin-bottom:-1px}
+.crm-tabs button[aria-selected="true"]{color:var(--c-navy); border-color:var(--c-blue)}
+.crm-head{display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; align-items:flex-start; margin-bottom:16px}
+.crm-head h3{font-family:var(--sans); font-size:clamp(19px,2.2vw,24px); font-weight:800; color:var(--c-navy); letter-spacing:-.2px}
+.crm-head small{display:block; margin-top:4px; font-size:13px; color:var(--c-soft)}
+.crm-head small u{color:var(--c-blue); text-decoration-color:var(--c-blue)}
+.crm-acts{display:flex; gap:8px}
+.crm-btn{display:inline-flex; align-items:center; gap:6px; font-size:13px !important; font-weight:700 !important; padding:9px 14px !important; border-radius:6px; border:1px solid var(--c-blue) !important; color:var(--c-blue) !important; background:#fff !important}
+.crm-btn.pri{background:var(--c-blue) !important; color:#fff !important}
+.crm-btn.spin svg{animation:crmspin .8s linear}
+@keyframes crmspin{to{transform:rotate(360deg)}}
+.crm-card{background:var(--c-card); border:1px solid var(--c-line); border-radius:10px; box-shadow:0 1px 2px rgba(16,24,40,.06); padding:18px; min-width:0}
+.crm-filters{display:flex; flex-wrap:wrap; gap:18px 28px; margin-bottom:16px}
+.crm-filters .fl{display:flex; flex-direction:column; gap:8px}
+.crm-lbl{font-size:12.5px; color:var(--c-soft); font-weight:600}
+.crm-chips{display:flex; flex-wrap:wrap; gap:6px}
+.crm-chip{font-size:14px !important; padding:8px 12px !important; border:1px solid #CDD3DC !important; border-radius:6px; background:#fff !important; display:inline-flex; align-items:center; gap:7px; min-height:38px}
+.crm-chip[aria-pressed="true"]{background:var(--c-blue-50) !important; border-color:var(--c-blue) !important; color:var(--c-navy) !important}
+.crm-chip.off{opacity:.45}
+.crm-chip i{width:10px; height:10px; border-radius:2px; display:inline-block}
+.crm .k0{background:var(--c-bug)} .crm .k1{background:var(--c-duv)} .crm .k2{background:var(--c-cfg)} .crm .k3{background:var(--c-mel)}
+.crm-stats{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; margin-bottom:16px}
+.crm-stat small{display:block; font-size:12.5px; color:var(--c-soft)}
+.crm-stat b{display:block; font-size:clamp(22px,2.6vw,30px); font-weight:800; margin:6px 0 4px; color:var(--c-ink); overflow-wrap:anywhere; line-height:1.1}
+.crm-grid{display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); gap:14px}
+.crm-ch{display:flex; justify-content:space-between; align-items:baseline; gap:10px; border-bottom:1px solid var(--c-line); padding-bottom:10px; margin-bottom:8px}
+.crm-ch h4{font-size:15px; font-weight:800; color:var(--c-navy)}
+.crm-ch span{font-size:12px; color:var(--c-soft)}
+.crm-rows{list-style:none; margin:0; padding:0}
+.crm-row{display:grid !important; grid-template-columns:minmax(0,1.1fr) minmax(0,1.5fr) 34px; gap:12px; align-items:center; width:100%; text-align:left; padding:10px 8px !important; border-radius:8px}
+.crm-row:hover{background:#F5F8FF !important}
+.crm-row[aria-pressed="true"]{background:var(--c-blue-50) !important; outline:1px solid var(--c-blue)}
+.crm-row .nm{font-size:14px; font-weight:600; line-height:1.25; min-width:0}
+.crm-row .nm small{display:block; font-weight:400; font-size:12px; color:var(--c-soft)}
+.crm-bar{display:flex; height:10px; border-radius:2px; overflow:hidden; background:#EEF1F5}
+.crm-bar i{height:100%; transition:width .4s ease}
+.crm-row .n{font-weight:700; text-align:right; font-variant-numeric:tabular-nums; font-size:14px}
+.crm-menu{font-size:12.5px; color:var(--c-soft); margin-top:10px}
+.crm-ie{display:flex; flex-wrap:wrap; gap:12px 24px; margin:6px 0 14px}
+.crm-ie .crm-chip{min-height:32px; padding:5px 11px !important; font-size:13px !important}
+.crm-ins{display:flex; flex-direction:column; gap:14px}
+.crm-in{border-top:1px solid var(--c-line); padding-top:12px}
+.crm-in:first-child{border-top:0; padding-top:0}
+.crm-tag{display:inline-block; font-size:11.5px; font-weight:700; color:var(--c-navy); background:var(--c-blue-50); border-radius:4px; padding:3px 8px}
+.crm-in b{display:block; font-size:15px; font-weight:800; margin:8px 0 4px; color:var(--c-ink)}
+.crm-in p{font-size:13.5px; line-height:1.55; color:var(--c-soft)}
+.crm-in .ie{font-size:12px; color:var(--c-soft); margin-top:6px}
+.crm-link{font-size:13px !important; font-weight:700 !important; color:var(--c-blue) !important; margin-bottom:10px}
+.crm-det h5{font-size:17px; font-weight:800; color:var(--c-ink)}
+.crm-det .sub{font-size:12.5px; color:var(--c-soft); margin-bottom:12px}
+.crm-goal{display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; background:#F7F9FC; border:1px solid var(--c-line); border-radius:8px; padding:10px 12px; margin-bottom:12px; font-size:13px}
+.crm-badge{font-size:12px; font-weight:700; border-radius:999px; padding:3px 10px}
+.crm-badge.ok{background:#E3F4E8; color:#1E6B34} .crm-badge.no{background:#FDE7E9; color:#A3122A}
+.crm-mini{display:flex; gap:6px; flex-wrap:wrap; margin-bottom:12px}
+.crm-mini span{font-size:12.5px; display:inline-flex; gap:5px; align-items:center; background:#F7F9FC; border:1px solid var(--c-line); border-radius:6px; padding:4px 8px}
+.crm-met h6{font-size:12.5px; font-weight:800; color:var(--c-navy); margin:10px 0 6px; text-transform:none}
+.crm-met dl{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin:0}
+.crm-met dl div{background:#F7F9FC; border:1px solid var(--c-line); border-radius:8px; padding:8px 10px}
+.crm-met dt{font-size:11.5px; color:var(--c-soft)} .crm-met dd{margin:2px 0 0; font-size:17px; font-weight:800}
+.crm-heart{display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:12px; margin-bottom:14px}
+.crm-heart .crm-card b{display:block; font-size:22px; font-weight:800; margin:6px 0 2px}
+.crm-heart small{font-size:12px; color:var(--c-soft)}
+.crm-heart em{font-style:normal; font-size:11.5px; font-weight:800; color:var(--c-navy); letter-spacing:.02em}
+.crm-hbar{height:8px; background:#EEF1F5; border-radius:4px; overflow:hidden; margin-top:6px}
+.crm-hbar i{display:block; height:100%; background:var(--c-blue); border-radius:4px; transition:width .5s ease}
+.crm-adopt{display:flex; flex-direction:column; gap:12px}
+.crm-adopt div{display:grid; grid-template-columns:minmax(0,1fr) 44px; gap:4px 10px; align-items:center; font-size:13.5px}
+.crm-adopt .crm-hbar{grid-column:1/-1; margin:0}
+.crm-adopt b{text-align:right}
+.crm-note{margin-top:12px; font-size:12.5px; color:var(--c-soft)}
+@media (max-width:900px){ .crm-stats{grid-template-columns:repeat(2,minmax(0,1fr))} .crm-grid{grid-template-columns:1fr} .crm-heart{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:480px){ .crm-row{grid-template-columns:minmax(0,1fr) 34px} .crm-row .crm-bar{grid-column:1/-1; grid-row:2} .crm-acts .crm-btn span{display:none} }
 </style>
 </head><body>
 
@@ -781,20 +862,10 @@ input[type="text"], textarea, [contenteditable]{cursor:text}
 
     <section class="dsec" aria-labelledby="dash-disc">
       <div class="wrap">
-        <div class="sec-head"><h2 id="dash-disc">The dashboard</h2><span class="hand">all on one screen</span></div>
-        <p class="res-txt">Two views, tickets by feature and platform usage, with filters by product, application form, menu feature and problem type.</p>
-        <div class="dash-wrap"><div class="dash" role="img" aria-label="Dashboard reproduction: filters by product and problem type, 455 tickets in the Wakeme PRO view, 291 bugs (64%), 118 with a UX signal, Payments as the feature with the most tickets (38), bars per feature and an insight prioritized by impact and effort">
-          <span class="sticker">dashboard reproduction</span>
-          <div class="d-tabs"><span class="on">Tickets by feature</span><span>Platform usage</span></div>
-          <div class="d-top"><div><h3>Support tickets by feature</h3><small>Source: Drive folder · daily read at 9 a.m.</small></div><span class="d-btn">↻</span></div>
-          <div class="d-filters"><div><span class="lbl">Product</span><div class="d-chips"><span class="on">Wakeme PRO</span><span>Wakeme One</span><span>GuideMe</span></div></div>
-            <div><span class="lbl">Problem type</span><div class="d-chips"><span><i class="t0"></i>Bug</span><span><i class="t1"></i>Usage question</span><span><i class="t2"></i>Configuration</span><span><i class="t3"></i>Improvement</span></div></div></div>
-          <div class="d-stats"><div class="d-stat"><small>Tickets in view</small><b>455</b><small>Wakeme PRO</small></div><div class="d-stat"><small>Bugs</small><b>291</b><small>64%</small></div><div class="d-stat"><small>With a UX signal</small><b>118</b><small>likely cause in the interface</small></div><div class="d-stat"><small>Feature with most tickets</small><b>Payments</b><small>38 tickets</small></div></div>
-          <div class="d-grid"><div class="d-card"><h4>Features with the most tickets</h4><ul class="d-bars"><li><span class="nm">Payments<small>Candidates</small></span><span class="bar"><i class="t0" style="width:94.7%"></i><i class="t3" style="width:5.3%"></i></span><span class="n">38</span></li><li><span class="nm">Automation<small>Marketing</small></span><span class="bar"><i class="t0" style="width:47.4%"></i><i class="t1" style="width:28.9%"></i><i class="t2" style="width:13.2%"></i><i class="t3" style="width:7.9%"></i></span><span class="n">37</span></li><li><span class="nm">Candidate Applications<small>Candidates</small></span><span class="bar"><i class="t0" style="width:63.2%"></i><i class="t1" style="width:18.4%"></i><i class="t3" style="width:2.6%"></i></span><span class="n">32</span></li><li><span class="nm">TOTVS Integration<small>Integrations</small></span><span class="bar"><i class="t0" style="width:52.6%"></i><i class="t1" style="width:5.3%"></i><i class="t2" style="width:5.3%"></i><i class="t3" style="width:5.3%"></i></span><span class="n">26</span></li><li><span class="nm">Online Essays<small>Results</small></span><span class="bar"><i class="t0" style="width:34.2%"></i><i class="t1" style="width:7.9%"></i><i class="t2" style="width:2.6%"></i></span><span class="n">17</span></li><li><span class="nm">Advanced Location<small>Outside the menu</small></span><span class="bar"><i class="t0" style="width:34.2%"></i><i class="t1" style="width:7.9%"></i></span><span class="n">16</span></li></ul></div>
-            <div class="d-card d-ins"><h4>Insights and improvements</h4><div class="d-ie"><div><span class="lbl">Impact</span><div class="d-chips"><span>High</span><span>Medium</span><span>Low</span></div></div><div><span class="lbl">Effort</span><div class="d-chips"><span>High</span><span>Medium</span><span>Low</span></div></div></div>
-              <span class="tag">Overview</span><b>The biggest problem is not knowing what happened</b><p>In payments, integrations, essays, call-ups, contracts and exports, the process stalls midway and nobody sees it. Many become tickets only because the customer has no status and no way to retry.</p></div></div>
-        </div></div>
-        <p class="dash-cap">Wakeme PRO view, redrawn in this site’s style from the real dashboard. 55 of the 111 menu features had tickets.</p>
+        <div class="sec-head"><h2 id="dash-disc">The dashboard</h2><span class="hand">go ahead, click ↓</span></div>
+        <p class="res-txt">A prototype of the dashboard built with CRM Educacional’s design system. Switch products, filter by problem type, filter insights by impact and effort, click a feature to see its metrics and open the platform usage tab.</p>
+        <div class="crm" id="crmProto" data-lang="en" aria-label="Interactive dashboard prototype" role="region"></div><script type="application/json" id="crmData">{"pro": {"features": [["pay", ["Pagamentos", "Payments"], ["Candidatos", "Candidates"], [36, 0, 0, 2], 8, {"u": 1240, "s": 3.1, "c": 58, "r": 41, "t": 19, "sc": 72, "k": 34, "g": 15}], ["auto", ["Automação", "Automation"], ["Marketing", "Marketing"], [18, 11, 5, 3], 16, {"u": 860, "s": 2.4, "c": 46, "r": 33, "t": 27, "sc": 61, "k": 22, "g": 20}], ["insc", ["Inscrições do Candidato", "Candidate Applications"], ["Candidatos", "Candidates"], [24, 7, 0, 1], 9, {"u": 2310, "s": 4.2, "c": 71, "r": 18, "t": 12, "sc": 78, "k": 41, "g": 20}], ["totvs", ["Integração TOTVS", "TOTVS Integration"], ["Integrações", "Integrations"], [20, 2, 2, 2], 4, {"u": 140, "s": 1.2, "c": 64, "r": 9, "t": 8, "sc": 55, "k": 18, "g": 10}], ["red", ["Redações On-line", "Online Essays"], ["Apuração de Resultados", "Results"], [13, 3, 1, 0], 4, {"u": 530, "s": 1.8, "c": 67, "r": 12, "t": 10, "sc": 69, "k": 29, "g": 15}], ["loc", ["Localização avançada", "Advanced Location"], ["Fora do menu", "Outside the menu"], [13, 3, 0, 0], 3, {"u": 210, "s": 0.9, "c": 52, "r": 7, "t": 21, "sc": 48, "k": 15, "g": 10}], ["etc", ["Outras 49 features", "49 other features"], ["Várias", "Various"], [167, 70, 30, 22], 74, null]], "menu": [55, 111], "nps": [45, 0]}, "one": {"features": [["kanban", ["Kanban de Leads", "Leads Kanban"], ["Leads", "Leads"], [6, 9, 3, 2], 11, {"u": 980, "s": 5.6, "c": 74, "r": 14, "t": 9, "sc": 80, "k": 46, "g": 20}], ["insc1", ["Inscrições", "Applications"], ["Candidatos", "Candidates"], [4, 6, 1, 1], 6, {"u": 760, "s": 3.3, "c": 69, "r": 10, "t": 11, "sc": 71, "k": 37, "g": 15}], ["res", ["Resumo por IA", "AI Summary"], ["IA", "AI"], [2, 5, 0, 4], 6, {"u": 310, "s": 1.6, "c": 81, "r": 4, "t": 6, "sc": 66, "k": 28, "g": 10}], ["merge", ["Mesclagem de leads", "Lead Merge"], ["Leads", "Leads"], [5, 2, 1, 1], 3, {"u": 190, "s": 0.8, "c": 57, "r": 8, "t": 17, "sc": 52, "k": 21, "g": 10}]], "menu": [4, 38], "nps": null}, "guide": {"features": [["corr", ["Correção por IA", "AI Grading"], ["IA", "AI"], [3, 4, 0, 3], 5, {"u": 420, "s": 2.2, "c": 77, "r": 6, "t": 7, "sc": 70, "k": 31, "g": 10}], ["trail", ["Trilhas", "Learning Paths"], ["Conteúdo", "Content"], [2, 3, 1, 1], 3, {"u": 650, "s": 2.9, "c": 63, "r": 5, "t": 13, "sc": 74, "k": 26, "g": 10}], ["agenda", ["Agenda", "Calendar"], ["Atendimento", "Service"], [1, 2, 0, 0], 1, {"u": 280, "s": 1.4, "c": 88, "r": 2, "t": 4, "sc": 58, "k": 19, "g": 10}]], "menu": [3, 24], "nps": null}}</script><script type="application/json" id="crmStr">{"tabs": ["Tickets by feature", "Platform usage"], "title": "Support tickets by feature", "src": "Source: Tickets folder · Freshdesk · daily read at 9 a.m.", "csv": "Import CSV", "upd": "Refresh", "f_prod": "Product", "prods": ["Wakeme PRO", "Wakeme One", "GuideMe"], "f_type": "Problem type", "types": ["Bug", "Usage question", "Configuration", "Improvement"], "f_feat": "Menu feature", "st": ["Tickets in view", "Bugs", "With a UX signal", "Feature with most tickets"], "ux_sub": "likely cause in the interface", "tk": "tickets", "bars_h": "Features with the most tickets", "bars_hint": "Click a feature to see its details", "ins_h": "Insights and improvements", "ins_gen": "Generated by Claude from {n} tickets", "imp": "Impact", "eff": "Effort", "lv": ["High", "Medium", "Low"], "none": "No insights match this filter.", "back": "← Back to insights", "goal": "Tracking goal", "goal_txt": "up to {g} tickets a month", "inside": "On target", "outside": "Off target", "hj": "Hotjar", "ga": "GA4 and UserGuiding", "m": ["Rage clicks per week", "U-turns", "Average scroll depth", "Click rate", "Monthly active users", "Sessions per user per week", "Flow completion"], "etc_note": "Groups the features with fewer tickets. Pick a specific feature to see its usage metrics.", "heart_h": "Product health (HEART)", "nps_lbl": "In-product NPS", "nps_v": "{v} views · {r} responses", "nps_none": "No active survey in this product", "heart": [["Happiness", "In-product NPS"], ["Engagement", "Sessions per user per week"], ["Adoption", "Institutions using it in the first 30 days"], ["Retention", "Active users who return next month"], ["Task success", "Average flow completion"]], "adopt_h": "New feature adoption (30 days)", "adopt": [["AI Summary", 38], ["AI Grading", 22], ["Lead Merge", 51]], "menu_txt": "{a} of {b} menu features with tickets", "ins": [["Overview", "The biggest problem is not knowing what happened", "In payments, integrations, essays, call-ups, contracts and exports, the process stalls midway and nobody sees it. Many become tickets only because the customer has no status and no way to retry.", 0, 1], ["Candidates", "The application form holds the biggest risk for enrollment", "Candidate Applications and Payments add up to 70 tickets in this view, and both sit on the student’s application path.", 0, 1], ["Marketing", "Automation causes more questions than bugs", "11 of the 37 Automation tickets are usage questions and 5 are configuration issues: interface signals, not code.", 1, 2]]}</script>
+        <p class="dash-cap">The Wakeme PRO ticket totals, the type breakdown for the six features with the most tickets, the first insight and the NPS come from the real dashboard. Usage metrics, Wakeme One and GuideMe data and per-feature tickets outside the top six are illustrative, to show how the dashboard works without exposing customer data.</p>
       </div>
     </section>
 
@@ -1019,6 +1090,81 @@ document.querySelectorAll('.lang-switch a[data-lang]').forEach(function(a){
   if(reduce || !window.IntersectionObserver) return;
   var io=new IntersectionObserver(function(es){ es.forEach(function(e){ var s=e.target; if(!s.pauseAnimations) return; if(e.isIntersecting) s.unpauseAnimations(); else s.pauseAnimations(); }); });
   svgs.forEach(function(s){ io.observe(s); });
+})();
+</script>
+<script>
+(function(){
+  var root=document.getElementById('crmProto'); if(!root) return;
+  var D=JSON.parse(document.getElementById('crmData').textContent), S=JSON.parse(document.getElementById('crmStr').textContent), L=root.dataset.lang==='en'?1:0;
+  var st={prod:'pro', types:[1,1,1,1], sel:null, tab:0, imp:null, eff:null};
+  var nf=function(n){ return n.toLocaleString(L?'en-US':'pt-BR'); };
+  function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+  function cnt(f){ var c=0; f[3].forEach(function(v,i){ if(st.types[i]) c+=v; }); return c; }
+  function render(){
+    var P=D[st.prod], F=P.features, tot=0, bugs=0, ux=0, top=null;
+    F.forEach(function(f){ var c=cnt(f); tot+=c; if(st.types[0]) bugs+=f[3][0]; ux+=Math.round(f[4]*(c/(f[3].reduce(function(a,b){return a+b;},0)||1))); if(f[5] && (!top || c>cnt(top))) top=f; });
+    var h='';
+    h+='<div class="crm-tabs" role="tablist">'+S.tabs.map(function(t,i){ return '<button type="button" role="tab" aria-selected="'+(st.tab===i)+'" data-tab="'+i+'">'+esc(t)+'</button>'; }).join('')+'</div>';
+    h+='<div class="crm-head"><div><h3>'+esc(st.tab?S.heart_h:S.title)+'</h3><small><u>'+esc(S.src.split(' · ')[0])+'</u> · '+esc(S.src.split(' · ').slice(1).join(' · '))+'</small></div><div class="crm-acts"><button type="button" class="crm-btn" data-noop><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg><span>'+esc(S.csv)+'</span></button><button type="button" class="crm-btn pri" data-refresh><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg><span>'+esc(S.upd)+'</span></button></div></div>';
+    h+='<div class="crm-card crm-filters"><div class="fl"><span class="crm-lbl">'+esc(S.f_prod)+'</span><div class="crm-chips">'+['pro','one','guide'].map(function(k,i){ return '<button type="button" class="crm-chip" aria-pressed="'+(st.prod===k)+'" data-prod="'+k+'">'+esc(S.prods[i])+'</button>'; }).join('')+'</div></div>';
+    if(!st.tab) h+='<div class="fl"><span class="crm-lbl">'+esc(S.f_type)+'</span><div class="crm-chips">'+S.types.map(function(t,i){ return '<button type="button" class="crm-chip'+(st.types[i]?'':' off')+'" aria-pressed="'+!!st.types[i]+'" data-type="'+i+'"><i class="k'+i+'"></i>'+esc(t)+'</button>'; }).join('')+'</div></div>';
+    h+='</div>';
+    if(!st.tab){
+      h+='<div class="crm-stats">'+[[S.st[0],nf(tot),S.prods[['pro','one','guide'].indexOf(st.prod)]],[S.st[1],nf(bugs),tot?Math.round(bugs/tot*100)+'%':'0%'],[S.st[2],nf(ux),S.ux_sub],[S.st[3],top?top[1][L]:'—',top?cnt(top)+' '+S.tk:'']].map(function(s){ return '<div class="crm-card crm-stat"><small>'+esc(s[0])+'</small><b>'+esc(s[1])+'</b><small>'+esc(s[2])+'</small></div>'; }).join('')+'</div>';
+      var mx=Math.max.apply(null,F.filter(function(f){return f[5];}).map(function(f){ return f[3].reduce(function(a,b){return a+b;},0); }));
+      var rows=F.map(function(f){ var c=cnt(f), seg=f[3].map(function(v,i){ return st.types[i]&&v?'<i class="k'+i+'" style="width:'+(Math.min(v/mx,1)*100).toFixed(1)+'%"></i>':''; }).join('');
+        return '<li><button type="button" class="crm-row" aria-pressed="'+(st.sel===f[0])+'" data-feat="'+f[0]+'"><span class="nm">'+esc(f[1][L])+'<small>'+esc(f[2][L])+'</small></span><span class="crm-bar'+(f[5]?'':' rest')+'">'+(f[5]?seg:f[3].map(function(v,i){ var t=f[3].reduce(function(a,b){return a+b;},0); return st.types[i]&&v?'<i class="k'+i+'" style="width:'+(v/t*100).toFixed(1)+'%"></i>':''; }).join(''))+'</span><span class="n">'+c+'</span></button></li>'; }).join('');
+      h+='<div class="crm-grid"><div class="crm-card"><div class="crm-ch"><h4>'+esc(S.bars_h)+'</h4><span>'+esc(S.bars_hint)+'</span></div><ul class="crm-rows">'+rows+'</ul><p class="crm-menu">'+esc(S.menu_txt.replace('{a}',P.menu[0]).replace('{b}',P.menu[1]))+'</p></div>';
+      var sf=F.filter(function(f){return f[0]===st.sel;})[0];
+      h+='<div class="crm-card">'+(sf?detail(sf):insights(tot))+'</div></div>';
+    } else h+=usage(P);
+    root.innerHTML=h;
+  }
+  function insights(tot){
+    var lv=S.lv, list=(st.prod==='pro'?S.ins:[]).filter(function(x){ return (st.imp===null||x[3]===st.imp)&&(st.eff===null||x[4]===st.eff); });
+    var chips=function(kind,cur){ return lv.map(function(l,i){ return '<button type="button" class="crm-chip" aria-pressed="'+(cur===i)+'" data-'+kind+'="'+i+'">'+esc(l)+'</button>'; }).join(''); };
+    var h='<div class="crm-ch"><h4>'+esc(S.ins_h)+'</h4><span>'+esc(S.ins_gen.replace('{n}',nf(tot)))+'</span></div>';
+    h+='<div class="crm-ie"><div><span class="crm-lbl">'+esc(S.imp)+'</span><div class="crm-chips">'+chips('imp',st.imp)+'</div></div><div><span class="crm-lbl">'+esc(S.eff)+'</span><div class="crm-chips">'+chips('eff',st.eff)+'</div></div></div>';
+    h+='<div class="crm-ins">'+(list.length?list.map(function(x){ return '<div class="crm-in"><span class="crm-tag">'+esc(x[0])+'</span><b>'+esc(x[1])+'</b><p>'+esc(x[2])+'</p><div class="ie">'+esc(S.imp)+': '+esc(lv[x[3]])+' · '+esc(S.eff)+': '+esc(lv[x[4]])+'</div></div>'; }).join(''):'<p class="crm-note">'+esc(S.none)+'</p>')+'</div>';
+    return h;
+  }
+  function detail(f){
+    var c=f[3].reduce(function(a,b){return a+b;},0), m=f[5];
+    var h='<button type="button" class="crm-link" data-back>'+esc(S.back)+'</button><div class="crm-det"><h5>'+esc(f[1][L])+'</h5><p class="sub">'+esc(f[2][L])+' · '+c+' '+esc(S.tk)+'</p>';
+    h+='<div class="crm-mini">'+f[3].map(function(v,i){ return '<span><i class="k'+i+'" style="width:8px;height:8px;border-radius:2px;display:inline-block"></i>'+esc(S.types[i])+' <b>'+v+'</b></span>'; }).join('')+'</div>';
+    if(!m) return h+'<p class="crm-note">'+esc(S.etc_note)+'</p></div>';
+    var ok=c<=m.g;
+    h+='<div class="crm-goal"><span><b>'+esc(S.goal)+':</b> '+esc(S.goal_txt.replace('{g}',m.g))+'</span><span class="crm-badge '+(ok?'ok':'no')+'">'+esc(ok?S.inside:S.outside)+'</span></div>';
+    var M=S.m;
+    h+='<div class="crm-met"><h6>'+esc(S.hj)+'</h6><dl><div><dt>'+esc(M[0])+'</dt><dd>'+m.r+'</dd></div><div><dt>'+esc(M[1])+'</dt><dd>'+m.t+'%</dd></div><div><dt>'+esc(M[2])+'</dt><dd>'+m.sc+'%</dd></div><div><dt>'+esc(M[3])+'</dt><dd>'+m.k+'%</dd></div></dl>';
+    h+='<h6>'+esc(S.ga)+'</h6><dl><div><dt>'+esc(M[4])+'</dt><dd>'+nf(m.u)+'</dd></div><div><dt>'+esc(M[5])+'</dt><dd>'+String(m.s).replace('.',L?'.':',')+'</dd></div><div><dt>'+esc(M[6])+'</dt><dd>'+m.c+'%</dd></div></dl></div></div>';
+    return h;
+  }
+  function usage(P){
+    var F=P.features.filter(function(f){return f[5];}), H=S.heart;
+    var avgS=(F.reduce(function(a,f){return a+f[5].s;},0)/F.length).toFixed(1).replace('.',L?'.':',');
+    var avgC=Math.round(F.reduce(function(a,f){return a+f[5].c;},0)/F.length);
+    var nps=P.nps?S.nps_v.replace('{v}',P.nps[0]).replace('{r}',P.nps[1]):S.nps_none;
+    var vals=[[P.nps?P.nps[1]+'':'—',nps,null],[avgS,H[1][1],null],[(st.prod==='pro'?38:st.prod==='one'?44:29)+'%',H[2][1],st.prod==='pro'?38:st.prod==='one'?44:29],[(st.prod==='pro'?62:st.prod==='one'?68:57)+'%',H[3][1],st.prod==='pro'?62:st.prod==='one'?68:57],[avgC+'%',H[4][1],avgC]];
+    var h='<div class="crm-heart">'+vals.map(function(v,i){ return '<div class="crm-card"><em>'+esc(H[i][0])+'</em><b>'+esc(v[0])+'</b><small>'+esc(v[1])+'</small>'+(v[2]!==null?'<div class="crm-hbar"><i style="width:'+v[2]+'%"></i></div>':'')+'</div>'; }).join('')+'</div>';
+    h+='<div class="crm-grid"><div class="crm-card"><div class="crm-ch"><h4>'+esc(S.adopt_h)+'</h4></div><div class="crm-adopt">'+S.adopt.map(function(a){ return '<div><span>'+esc(a[0])+'</span><b>'+a[1]+'%</b><div class="crm-hbar"><i style="width:'+a[1]+'%"></i></div></div>'; }).join('')+'</div></div>';
+    h+='<div class="crm-card"><div class="crm-ch"><h4>'+esc(S.m[6])+'</h4></div><div class="crm-adopt">'+F.map(function(f){ return '<div><span>'+esc(f[1][L])+'</span><b>'+f[5].c+'%</b><div class="crm-hbar"><i style="width:'+f[5].c+'%"></i></div></div>'; }).join('')+'</div></div></div>';
+    return h;
+  }
+  root.addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b||!root.contains(b)) return;
+    if(b.dataset.tab!==undefined){ st.tab=+b.dataset.tab; }
+    else if(b.dataset.prod){ st.prod=b.dataset.prod; st.sel=null; }
+    else if(b.dataset.type!==undefined){ var i=+b.dataset.type; st.types[i]=st.types[i]?0:1; if(!st.types.some(Boolean)) st.types=[1,1,1,1]; }
+    else if(b.dataset.feat){ st.sel = st.sel===b.dataset.feat?null:b.dataset.feat; }
+    else if(b.dataset.back!==undefined){ st.sel=null; }
+    else if(b.dataset.imp!==undefined){ var v=+b.dataset.imp; st.imp = st.imp===v?null:v; }
+    else if(b.dataset.eff!==undefined){ var w=+b.dataset.eff; st.eff = st.eff===w?null:w; }
+    else if(b.dataset.refresh!==undefined){ b.classList.remove('spin'); void b.offsetWidth; b.classList.add('spin'); return; }
+    else return;
+    render();
+  });
+  render();
 })();
 </script>
 </body></html>
