@@ -584,6 +584,16 @@ input[type="text"], textarea, [contenteditable]{cursor:text}
 }
 </style>
 <style>
+/* client logo in case hero */
+.c-top{display:flex; justify-content:space-between; align-items:center; gap:var(--s3); flex-wrap:wrap}
+.c-top .back{margin:0}
+.c-logo{display:inline-flex; align-items:center; background:#111; border:var(--b-ui) solid var(--line); border-radius:var(--r-pill); padding:10px 20px; transform:rotate(-2deg)}
+.c-logo img{display:block; height:40px; width:auto}
+.c-logo.round{padding:4px}
+.c-logo.round img{height:68px; border-radius:50%}
+@media (max-width:560px){ .c-logo img{height:32px} .c-logo.round img{height:56px} }
+</style>
+<style>
 /* discovery case */
 .pipe{display:grid; grid-template-columns:minmax(0,2.2fr) auto minmax(0,1fr) auto minmax(0,1.6fr); gap:var(--s3); align-items:center; margin-top:var(--s5)}
 .pipe-lanes{display:flex; flex-direction:column; gap:var(--s4)}
@@ -858,7 +868,7 @@ input[type="text"], textarea, [contenteditable]{cursor:text}
   <div class="view" id="view-case-discovery">
     <section class="c-hero">
       <div class="wrap">
-        <a class="back" href="../../#cases">← All case studies</a>
+        <div class="c-top"><a class="back" href="../../#cases">← All case studies</a><span class="c-logo"><img src="/logos/crm-educacional.webp" alt="CRM Educacional logo" width="900" height="159"></span></div>
         <h1>From support ticket to insight in <span class="mark">a few hours</span></h1>
         <p class="c-lede">I built an agentic continuous discovery workflow for Wakeme, by CRM Educacional. It reads every support ticket daily, separates bugs from usability issues and cross-references each feature with usage data from Hotjar, GA4 and UserGuiding.</p>
         <dl class="facts"><div><dt>Role</dt><dd>Design Ops and Senior Product Designer</dd></div><div><dt>Product</dt><dd>Wakeme PRO, Wakeme One and GuideMe</dd></div><div><dt>Volume</dt><dd><span class="tab">about 413</span> tickets a month</dd></div><div><dt>Tools</dt><dd>Cursor, Freshdesk API, Hotjar MCP, GA4, UserGuiding, Google Drive and Claude</dd></div><div><dt>Deliverable</dt><dd>Daily agentic workflow and a per-feature dashboard</dd></div></dl>

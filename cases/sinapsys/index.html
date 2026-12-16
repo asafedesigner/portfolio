@@ -583,6 +583,16 @@ input[type="text"], textarea, [contenteditable]{cursor:text}
   .nav{margin-left:auto}
 }
 </style>
+<style>
+/* client logo in case hero */
+.c-top{display:flex; justify-content:space-between; align-items:center; gap:var(--s3); flex-wrap:wrap}
+.c-top .back{margin:0}
+.c-logo{display:inline-flex; align-items:center; background:#111; border:var(--b-ui) solid var(--line); border-radius:var(--r-pill); padding:10px 20px; transform:rotate(-2deg)}
+.c-logo img{display:block; height:40px; width:auto}
+.c-logo.round{padding:4px}
+.c-logo.round img{height:68px; border-radius:50%}
+@media (max-width:560px){ .c-logo img{height:32px} .c-logo.round img{height:56px} }
+</style>
 </head><body>
 
 
@@ -612,7 +622,7 @@ input[type="text"], textarea, [contenteditable]{cursor:text}
   <div class="view" id="view-case-sinapsys">
     <section class="c-hero">
       <div class="wrap">
-        <a class="back" href="../../#cases">← Todos os cases</a>
+        <div class="c-top"><a class="back" href="../../#cases">← Todos os cases</a><span class="c-logo round"><img src="/logos/sinapsys.webp" alt="Logo da Sinapsys" width="200" height="200"></span></div>
         <h1>Mapeando pontos de interação e <span class="mark">fluxos conversacionais</span> de uma LLM</h1>
         <p class="c-lede">Esse é um projeto em que atuei como Product Designer, mapeando os estados, user journeys e pontos de contato da LLM.<br><br>O produto tem como objetivo ser um hub de IA para acelerar projetos internos, remover a barreira de contexto da LLM e diminuir a possibilidade de vazamento de dados.</p>
         <aside class="priv">

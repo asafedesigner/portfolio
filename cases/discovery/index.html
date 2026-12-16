@@ -584,6 +584,16 @@ input[type="text"], textarea, [contenteditable]{cursor:text}
 }
 </style>
 <style>
+/* client logo in case hero */
+.c-top{display:flex; justify-content:space-between; align-items:center; gap:var(--s3); flex-wrap:wrap}
+.c-top .back{margin:0}
+.c-logo{display:inline-flex; align-items:center; background:#111; border:var(--b-ui) solid var(--line); border-radius:var(--r-pill); padding:10px 20px; transform:rotate(-2deg)}
+.c-logo img{display:block; height:40px; width:auto}
+.c-logo.round{padding:4px}
+.c-logo.round img{height:68px; border-radius:50%}
+@media (max-width:560px){ .c-logo img{height:32px} .c-logo.round img{height:56px} }
+</style>
+<style>
 /* discovery case */
 .pipe{display:grid; grid-template-columns:minmax(0,2.2fr) auto minmax(0,1fr) auto minmax(0,1.6fr); gap:var(--s3); align-items:center; margin-top:var(--s5)}
 .pipe-lanes{display:flex; flex-direction:column; gap:var(--s4)}
@@ -858,7 +868,7 @@ input[type="text"], textarea, [contenteditable]{cursor:text}
   <div class="view" id="view-case-discovery">
     <section class="c-hero">
       <div class="wrap">
-        <a class="back" href="../../#cases">← Todos os cases</a>
+        <div class="c-top"><a class="back" href="../../#cases">← Todos os cases</a><span class="c-logo"><img src="/logos/crm-educacional.webp" alt="Logo da CRM Educacional" width="900" height="159"></span></div>
         <h1>Do ticket ao insight em <span class="mark">algumas horas</span></h1>
         <p class="c-lede">Montei um fluxo de agentes de discovery contínuo para o Wakeme, da CRM Educacional. Ele lê todos os tickets de suporte todo dia, separa bug de problema de usabilidade e cruza cada funcionalidade com os dados de uso do Hotjar, do GA4 e do UserGuiding.</p>
         <dl class="facts"><div><dt>Papel</dt><dd>Design Ops e Senior Product Designer</dd></div><div><dt>Produto</dt><dd>Wakeme PRO, Wakeme One e GuideMe</dd></div><div><dt>Volume</dt><dd><span class="tab">cerca de 413</span> tickets por mês</dd></div><div><dt>Ferramentas</dt><dd>Cursor, API do Freshdesk, MCP do Hotjar, GA4, UserGuiding, Google Drive e Claude</dd></div><div><dt>Entrega</dt><dd>Fluxo agêntico diário e painel por funcionalidade</dd></div></dl>

@@ -583,6 +583,16 @@ input[type="text"], textarea, [contenteditable]{cursor:text}
   .nav{margin-left:auto}
 }
 </style>
+<style>
+/* client logo in case hero */
+.c-top{display:flex; justify-content:space-between; align-items:center; gap:var(--s3); flex-wrap:wrap}
+.c-top .back{margin:0}
+.c-logo{display:inline-flex; align-items:center; background:#111; border:var(--b-ui) solid var(--line); border-radius:var(--r-pill); padding:10px 20px; transform:rotate(-2deg)}
+.c-logo img{display:block; height:40px; width:auto}
+.c-logo.round{padding:4px}
+.c-logo.round img{height:68px; border-radius:50%}
+@media (max-width:560px){ .c-logo img{height:32px} .c-logo.round img{height:56px} }
+</style>
 </head><body>
 
 
@@ -612,7 +622,7 @@ input[type="text"], textarea, [contenteditable]{cursor:text}
   <div class="view" id="view-case-adscanner">
     <section class="c-hero">
       <div class="wrap">
-        <a class="back" href="../../#cases">← Todos os cases</a>
+        <div class="c-top"><a class="back" href="../../#cases">← Todos os cases</a><span class="c-logo"><img src="/logos/adscanner.webp" alt="Logo da ADScanner" width="480" height="148"></span></div>
         <h1>Gerar um anúncio com IA sem saber escrever <span class="mark">prompt</span></h1>
         <p class="c-lede">Redesenho do wizard de criação de criativos por IA da ADScanner, plataforma brasileira de mídia paga. Entrei para entender por que a taxa de conclusão da feature era baixa e por que existiam inúmeros tickets.</p>
         <dl class="facts">
