@@ -643,7 +643,7 @@ input[type="text"], textarea, [contenteditable]{cursor:text}
       <div class="wrap">
         <div class="sec-head"><h2 id="vid-ads">O case em vídeo</h2><span class="hand">dá play aqui ↓</span></div>
         <div class="vid-frame">
-          <iframe src="../../ads-video.html" title="Case ADScanner em vídeo: do produto antigo às telas propostas" loading="lazy" allow="fullscreen"></iframe>
+          <iframe src="about:blank" data-src="../../ads-video.html" title="Case ADScanner em vídeo: do produto antigo às telas propostas" allow="fullscreen"></iframe>
         </div>
         <div class="vid-foot"><span class="caption">Cerca de 1min40, do produto antigo às telas propostas.</span><a class="btn btn-ghost" href="../../ads-video.html" target="_blank" rel="noopener">Abrir em tela cheia</a></div>
       </div>
@@ -1089,5 +1089,15 @@ input[type="text"], textarea, [contenteditable]{cursor:text}
 document.querySelectorAll('.lang-switch a[data-lang]').forEach(function(a){
   a.addEventListener('click', function(){ document.cookie = 'lang=' + a.dataset.lang + '; path=/; max-age=31536000; SameSite=Lax'; });
 });
+</script>
+<script>
+(function(){
+  var frames=[].slice.call(document.querySelectorAll('.vid-frame iframe[data-src]'));
+  if(!frames.length) return;
+  function start(f){ if(!f.dataset.started){ f.dataset.started='1'; f.src=f.dataset.src; } }
+  if(!('IntersectionObserver' in window)){ frames.forEach(start); return; }
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ start(e.target); io.unobserve(e.target); } }); },{threshold:.5});
+  frames.forEach(function(f){ io.observe(f); });
+})();
 </script>
 </body></html>
